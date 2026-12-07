@@ -58,7 +58,7 @@ DC voltage transfer characteristic and voltage gain.
 | Parameter | Result |
 |---|---:|
 | Switching threshold | 2.433075 V |
-| Maximum voltage gain | -47.8797 V/V |
+| Maximum voltage gain | - 47.8797 V/V |
 | Input voltage at maximum gain | 2.4300 V |
 
 ## Repository Structure
