@@ -1,0 +1,19 @@
+CMOS Inverter Sizing Configuration C
+
+VDD vdd 0 DC 5
+VIN in 0 DC 0
+
+MP1 out in vdd vdd PMOS W=30u L=1u
+MN1 out in 0 0 NMOS W=10u L=1u
+
+.model NMOS NMOS (LEVEL=1 VTO=1 KP=120u LAMBDA=0.03)
+.model PMOS PMOS (LEVEL=1 VTO=-1 KP=50u LAMBDA=0.03)
+
+.control
+set wr_singlescale
+set wr_vecnames
+dc VIN 0 5 0.01
+wrdata simulation/sizing/vtc_C.dat v(in) v(out)
+quit
+.endc
+.end
