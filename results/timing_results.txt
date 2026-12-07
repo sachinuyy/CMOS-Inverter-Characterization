@@ -1,0 +1,37 @@
+CMOS INVERTER TRANSIENT TIMING ANALYSIS
+
+Simulation conditions:
+Supply voltage: 5 V
+NMOS width: 10 um
+PMOS width: 20 um
+Channel length: 1 um
+Load capacitance: 10 fF
+Input rise/fall time: 100 ps
+Simulation duration: 20 ns
+
+Measured results:
+
+Output rise time:
+Event 1: 28.111 ps
+Event 2: 28.111 ps
+Average: 28.111 ps
+
+Output fall time:
+Event 1: 26.697 ps
+Event 2: 26.708 ps
+Average: 26.7025 ps
+
+Propagation delay tPHL:
+Event 1: 11.665 ps
+Event 2: 11.339 ps
+Average: 11.502 ps
+
+Propagation delay tPLH:
+Event 1: 15.111 ps
+Event 2: 15.111 ps
+Average: 15.111 ps
+
+Note:
+Results are obtained from a simplified Level 1 MOSFET
+simulation using ngspice. They are not fabricated-device
+measurements.

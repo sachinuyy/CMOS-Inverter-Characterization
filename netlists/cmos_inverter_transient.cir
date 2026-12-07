@@ -1,0 +1,32 @@
+CMOS Inverter Transient Response Analysis
+
+* Supply voltage
+VDD vdd 0 DC 5
+
+* Pulse input: Vlow Vhigh Delay Rise Fall Width Period
+VIN in 0 PULSE(0 5 0 100p 100p 5n 10n)
+
+* CMOS inverter
+MP1 out in vdd vdd PMOS W=20u L=1u
+MN1 out in 0 0 NMOS W=10u L=1u
+
+* MOSFET models
+.model NMOS NMOS (LEVEL=1 VTO=1 KP=120u LAMBDA=0.03)
+.model PMOS PMOS (LEVEL=1 VTO=-1 KP=50u LAMBDA=0.03)
+
+* Output load capacitance
+CLOAD out 0 10f
+
+.control
+set wr_singlescale
+set wr_vecnames
+
+* Transient analysis: 10 ps step, 20 ns duration
+tran 10p 20n
+
+* Export time, input and output voltages
+wrdata simulation/transient/transient_data.dat v(in) v(out)
+
+quit
+.endc
+.end
