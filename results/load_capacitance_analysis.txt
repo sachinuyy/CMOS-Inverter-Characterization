@@ -1,0 +1,30 @@
+CMOS INVERTER LOAD CAPACITANCE ANALYSIS
+
+Supply voltage: 5 V
+Switching frequency: 100 MHz
+PMOS width: 20 um
+NMOS width: 10 um
+Channel length: 1 um
+
+SIMULATION RESULTS
+
+Load capacitance: 5 fF
+Average supply power: 35.595844 uW
+
+Load capacitance: 10 fF
+Average supply power: 45.516085 uW
+
+Load capacitance: 20 fF
+Average supply power: 66.613000 uW
+
+OBSERVATION
+
+Average supply power increases with load capacitance.
+A larger load capacitance requires more charge transfer
+during output switching.
+
+The measured supply power includes capacitive switching
+and other transient contributions.
+
+All results are based on a simplified Level 1 MOSFET
+simulation model and are not silicon measurements.

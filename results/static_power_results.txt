@@ -1,0 +1,28 @@
+CMOS INVERTER STATIC POWER ANALYSIS
+
+Supply voltage: 5 V
+PMOS width: 20 um
+NMOS width: 10 um
+Channel length: 1 um
+
+Logic LOW:
+Input voltage: 0 V
+Output voltage: 5 V
+Supply current: -5.01000283 pA
+Static power: approximately 25.05 pW
+
+Logic HIGH:
+Input voltage: 5 V
+Output voltage: approximately 0 V
+Supply current: -5.01000000 pA
+Static power: approximately 25.05 pW
+
+Observation:
+The CMOS inverter exhibits very low simulated static power
+in both steady-state logic conditions.
+
+Note:
+Results are based on a simplified Level 1 MOSFET model.
+The small simulated current may be influenced by numerical
+conductance settings and should not be interpreted as
+measured physical leakage.

@@ -1,0 +1,31 @@
+CMOS INVERTER SWITCHING FREQUENCY ANALYSIS
+
+Supply voltage: 5 V
+Load capacitance: 10 fF
+PMOS width: 20 um
+NMOS width: 10 um
+Channel length: 1 um
+
+SIMULATION RESULTS
+
+Frequency: 50 MHz
+Average supply power: 22.758055 uW
+
+Frequency: 100 MHz
+Average supply power: 45.516085 uW
+
+Frequency: 200 MHz
+Average supply power: 91.032146 uW
+
+OBSERVATION
+
+Average supply power increases with switching frequency.
+
+Doubling the switching frequency approximately doubles
+the average supply power under the simulated conditions.
+
+The results agree with the expected linear relationship
+between dynamic power and switching frequency.
+
+All results are based on a simplified Level 1 MOSFET
+simulation model and are not silicon measurements.
