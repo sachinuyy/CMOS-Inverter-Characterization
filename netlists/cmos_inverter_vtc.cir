@@ -1,0 +1,31 @@
+CMOS Inverter DC Voltage Transfer Characteristic
+
+* Supply voltage
+VDD vdd 0 DC 5
+
+* Input voltage
+VIN in 0 DC 0
+
+* PMOS transistor: Drain Gate Source Bulk
+MP1 out in vdd vdd PMOS W=20u L=1u
+
+* NMOS transistor: Drain Gate Source Bulk
+MN1 out in 0 0 NMOS W=10u L=1u
+
+* Simplified Level 1 transistor models
+.model NMOS NMOS (LEVEL=1 VTO=1 KP=120u LAMBDA=0.03)
+.model PMOS PMOS (LEVEL=1 VTO=-1 KP=50u LAMBDA=0.03)
+
+.control
+set wr_singlescale
+set wr_vecnames
+
+* Sweep input voltage from 0V to 5V
+dc VIN 0 5 0.01
+
+* Export input and output voltages
+wrdata vtc_data.dat v(in) v(out)
+
+quit
+.endc
+.end
